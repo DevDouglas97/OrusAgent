@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "tools": {
+    "run_command": "deny",
+    "write_file": "ask",
+    "replace_text": "ask",
+    "check_syntax": "ask",
+    "run_tests": "ask"
+  }
+}

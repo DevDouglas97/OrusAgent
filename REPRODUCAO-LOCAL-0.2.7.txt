@@ -1,0 +1,31 @@
+Orus 0.2.7 — reprodução local (sem API externa)
+
+Pré-requisito do aplicativo e dos testes: Node.js 22.22.1 funcionando em Linux.
+Não executar npm install; não há dependências npm ou nativas.
+Não configurar chave/modelo para estes comandos.
+
+node --version
+node --test
+node bin/orus.mjs --version
+node bin/orus.mjs --tools
+node bin/orus.mjs --tools --read-only
+node bin/orus.mjs --help
+
+Validação adicional de PTY real (somente ferramenta de testes; requer Python 3
+com biblioteca padrão Linux, não é dependência do aplicativo):
+python3 scripts/validate-patch-pty.py /caminho/para/node
+
+O fixture de terminal opera só em projeto temporário criado pelo validador,
+sem API, credenciais ou processos do modelo. Não execute o fixture sozinho em
+um projeto real: ele propõe editar a.txt e b.txt para fins de teste.
+
+Prévia visual opcional, offline, requer TTY:
+node bin/orus.mjs --tui-demo
+
+Resultados desta entrega: TESTES.txt, TESTES-TERMINAL.txt e VALIDACAO-0.2.7.md.
+Contrato do novo fluxo: PATCHES-0.2.7.md.
+SHA256SUMS cobre todos os arquivos internos exceto o próprio manifesto.
+O checksum SHA-256 do ZIP é externo ao pacote.
+
+Não houve API NVIDIA, acesso a credenciais, acesso/instalação/teste no Zino-HD,
+nem instalação de serviço. Sem promessa de paridade completa com OpenCode.

@@ -1,0 +1,1672 @@
+TAP version 13
+# Subtest: exemplo: soma números positivos e negativos
+ok 1 - exemplo: soma números positivos e negativos
+  ---
+  duration_ms: 0.921984
+  type: 'test'
+  ...
+# Subtest: exports four OpenAI definitions and literal recursive find/search results
+ok 2 - exports four OpenAI definitions and literal recursive find/search results
+  ---
+  duration_ms: 31.140953
+  type: 'test'
+  ...
+# Subtest: read_lines paginates Unicode and enforces page bounds
+ok 3 - read_lines paginates Unicode and enforces page bounds
+  ---
+  duration_ms: 4.030199
+  type: 'test'
+  ...
+# Subtest: sensitive paths and symlinks are blocked; hidden build trees omitted
+ok 4 - sensitive paths and symlinks are blocked; hidden build trees omitted
+  ---
+  duration_ms: 8.904921
+  type: 'test'
+  ...
+# Subtest: preview_edit shows one exact change without mutation
+ok 5 - preview_edit shows one exact change without mutation
+  ---
+  duration_ms: 3.032448
+  type: 'test'
+  ...
+# Subtest: validates arguments and honors entry, text and result limits
+ok 6 - validates arguments and honors entry, text and result limits
+  ---
+  duration_ms: 4.150141
+  type: 'test'
+  ...
+# Subtest: --auto exige --project fornecido na CLI, não apenas variável ou cwd
+ok 7 - --auto exige --project fornecido na CLI, não apenas variável ou cwd
+  ---
+  duration_ms: 2.535657
+  type: 'test'
+  ...
+# Subtest: intervalo mínimo de 300 e arquivo de tarefa são obrigatórios juntos
+ok 8 - intervalo mínimo de 300 e arquivo de tarefa são obrigatórios juntos
+  ---
+  duration_ms: 0.840283
+  type: 'test'
+  ...
+# Subtest: read-only permanece ativo mesmo com --auto e opções desconhecidas são recusadas
+ok 9 - read-only permanece ativo mesmo com --auto e opções desconhecidas são recusadas
+  ---
+  duration_ms: 0.387537
+  type: 'test'
+  ...
+# Subtest: limitador espaça requisições e verifica parada antes e depois de esperar
+ok 10 - limitador espaça requisições e verifica parada antes e depois de esperar
+  ---
+  duration_ms: 1.279065
+  type: 'test'
+  ...
+# Subtest: flags fail early, automatic tools audit safely, and manual non-TTY writes remain denied
+ok 11 - flags fail early, automatic tools audit safely, and manual non-TTY writes remain denied
+  ---
+  duration_ms: 2029.872159
+  type: 'test'
+  ...
+# Subtest: secret redaction in tool results, follow-up payloads, and audit logs
+ok 12 - secret redaction in tool results, follow-up payloads, and audit logs
+  ---
+  duration_ms: 1690.731839
+  type: 'test'
+  ...
+# Subtest: PARAR before launch avoids API and preserves the stop file
+ok 13 - PARAR before launch avoids API and preserves the stop file
+  ---
+  duration_ms: 70.289316
+  type: 'test'
+  ...
+# Subtest: PARAR created by the first tool blocks the next tool in the same response
+ok 14 - PARAR created by the first tool blocks the next tool in the same response
+  ---
+  duration_ms: 135.796502
+  type: 'test'
+  ...
+# Subtest: daemon read-only emits state/report and stops promptly when PARAR is created
+ok 15 - daemon read-only emits state/report and stops promptly when PARAR is created
+  ---
+  duration_ms: 1137.558788
+  type: 'test'
+  ...
+# Subtest: check_syntax respeita aprovação manual/automática e audita a origem
+ok 16 - check_syntax respeita aprovação manual/automática e audita a origem
+  ---
+  duration_ms: 49.466258
+  type: 'test'
+  ...
+# Subtest: SafetyError do aprovador não é engolido pelas ferramentas de processo da 0.1.2
+ok 17 - SafetyError do aprovador não é engolido pelas ferramentas de processo da 0.1.2
+  ---
+  duration_ms: 7.168709
+  type: 'test'
+  ...
+# Subtest: aprovações de chamadas concorrentes não contaminam auditoria de leituras
+ok 18 - aprovações de chamadas concorrentes não contaminam auditoria de leituras
+  ---
+  duration_ms: 6.379211
+  type: 'test'
+  ...
+# Subtest: logs resumem novas leituras sem persistir linhas, snippets, diff ou corpo de scripts
+ok 19 - logs resumem novas leituras sem persistir linhas, snippets, diff ou corpo de scripts
+  ---
+  duration_ms: 39.882459
+  type: 'test'
+  ...
+# Subtest: catálogo offline extraído mantém 13/8 ferramentas e não cria estado operacional
+ok 20 - catálogo offline extraído mantém 13/8 ferramentas e não cria estado operacional
+  ---
+  duration_ms: 228.207994
+  type: 'test'
+  ...
+# Subtest: expõe exatamente três definições de função OpenAI
+ok 21 - expõe exatamente três definições de função OpenAI
+  ---
+  duration_ms: 3.563403
+  type: 'test'
+  ...
+# Subtest: project_info lê metadados e indicadores sem iniciar processos
+ok 22 - project_info lê metadados e indicadores sem iniciar processos
+  ---
+  duration_ms: 17.36111
+  type: 'test'
+  ...
+# Subtest: metadados JSON malformados retornam erro informativo em português
+ok 23 - metadados JSON malformados retornam erro informativo em português
+  ---
+  duration_ms: 3.483202
+  type: 'test'
+  ...
+# Subtest: análise de sintaxe não executa fonte e negação impede processo
+ok 24 - análise de sintaxe não executa fonte e negação impede processo
+  ---
+  duration_ms: 40.552384
+  type: 'test'
+  ...
+# Subtest: erros de sintaxe, travessia, links e modo somente leitura são rejeitados
+ok 25 - erros de sintaxe, travessia, links e modo somente leitura são rejeitados
+  ---
+  duration_ms: 57.355094
+  type: 'test'
+  ...
+# Subtest: run_tests apresenta todos caminhos, exige aprovação e executa apenas os indicados
+ok 26 - run_tests apresenta todos caminhos, exige aprovação e executa apenas os indicados
+  ---
+  duration_ms: 135.943498
+  type: 'test'
+  ...
+# Subtest: run_tests retorna falha real quando um teste falha
+ok 27 - run_tests retorna falha real quando um teste falha
+  ---
+  duration_ms: 139.524866
+  type: 'test'
+  ...
+# Subtest: cancela sem iniciar processo se arquivo mudar durante aprovação
+ok 28 - cancela sem iniciar processo se arquivo mudar durante aprovação
+  ---
+  duration_ms: 3.27339
+  type: 'test'
+  ...
+# Subtest: project_info integrado é leitura, não executa scripts e funciona sem package.json
+ok 29 - project_info integrado é leitura, não executa scripts e funciona sem package.json
+  ---
+  duration_ms: 29.823059
+  type: 'test'
+  ...
+# Subtest: check_syntax integrado analisa sem executar código nem imports
+ok 30 - check_syntax integrado analisa sem executar código nem imports
+  ---
+  duration_ms: 81.033567
+  type: 'test'
+  ...
+# Subtest: run_tests integrado distingue aprovação de teste, falha real e negação
+ok 31 - run_tests integrado distingue aprovação de teste, falha real e negação
+  ---
+  duration_ms: 299.021203
+  type: 'test'
+  ...
+# Subtest: read-only bloqueia sintaxe e testes antes de pedir aprovação
+ok 32 - read-only bloqueia sintaxe e testes antes de pedir aprovação
+  ---
+  duration_ms: 1.874205
+  type: 'test'
+  ...
+# Subtest: testes aceitam somente arquivos explícitos protegidos, de 1 a 20
+ok 33 - testes aceitam somente arquivos explícitos protegidos, de 1 a 20
+  ---
+  duration_ms: 174.494076
+  type: 'test'
+  ...
+# Subtest: alteração de código durante aprovação cancela processo da ferramenta
+ok 34 - alteração de código durante aprovação cancela processo da ferramenta
+  ---
+  duration_ms: 4.823201
+  type: 'test'
+  ...
+# Subtest: NIM-like null role/content/tool_calls/usage are absent fields
+ok 35 - NIM-like null role/content/tool_calls/usage are absent fields
+  ---
+  duration_ms: 44.961426
+  type: 'test'
+  ...
+# Subtest: role assistant may repeat before finish; null fields after finish are ignored
+ok 36 - role assistant may repeat before finish; null fields after finish are ignored
+  ---
+  duration_ms: 1.135633
+  type: 'test'
+  ...
+# Subtest: tool null fragments are absent and non-null fragments still concatenate
+ok 37 - tool null fragments are absent and non-null fragments still concatenate
+  ---
+  duration_ms: 4.224954
+  type: 'test'
+  ...
+# Subtest: tool function array is invalid and never executes
+ok 38 - tool function array is invalid and never executes
+  ---
+  duration_ms: 1.570091
+  type: 'test'
+  ...
+# Subtest: no tool executes before DONE; exactly one validated execution follows DONE and final round
+ok 39 - no tool executes before DONE; exactly one validated execution follows DONE and final round
+  ---
+  duration_ms: 24.361751
+  type: 'test'
+  ...
+# Subtest: rejeita provider error sem execução e sem retry
+ok 40 - rejeita provider error sem execução e sem retry
+  ---
+  duration_ms: 1.193791
+  type: 'test'
+  ...
+# Subtest: rejeita SSE error after completed tool sem execução e sem retry
+ok 41 - rejeita SSE error after completed tool sem execução e sem retry
+  ---
+  duration_ms: 2.822312
+  type: 'test'
+  ...
+# Subtest: rejeita truncated stream sem execução e sem retry
+ok 42 - rejeita truncated stream sem execução e sem retry
+  ---
+  duration_ms: 1.659034
+  type: 'test'
+  ...
+# Subtest: rejeita bad finish sem execução e sem retry
+ok 43 - rejeita bad finish sem execução e sem retry
+  ---
+  duration_ms: 1.307589
+  type: 'test'
+  ...
+# Subtest: rejeita tool_calls finish without a tool sem execução e sem retry
+ok 44 - rejeita tool_calls finish without a tool sem execução e sem retry
+  ---
+  duration_ms: 1.125596
+  type: 'test'
+  ...
+# Subtest: rejeita stop finish with a tool sem execução e sem retry
+ok 45 - rejeita stop finish with a tool sem execução e sem retry
+  ---
+  duration_ms: 0.650488
+  type: 'test'
+  ...
+# Subtest: rejeita second tool invalid sem execução e sem retry
+ok 46 - rejeita second tool invalid sem execução e sem retry
+  ---
+  duration_ms: 0.491748
+  type: 'test'
+  ...
+# Subtest: rejeita missing assistant role sem execução e sem retry
+ok 47 - rejeita missing assistant role sem execução e sem retry
+  ---
+  duration_ms: 0.580327
+  type: 'test'
+  ...
+# Subtest: rejeita semantic delta after finish sem execução e sem retry
+ok 48 - rejeita semantic delta after finish sem execução e sem retry
+  ---
+  duration_ms: 0.643542
+  type: 'test'
+  ...
+# Subtest: rejeita DONE lacks event delimiter sem execução e sem retry
+ok 49 - rejeita DONE lacks event delimiter sem execução e sem retry
+  ---
+  duration_ms: 0.519473
+  type: 'test'
+  ...
+# Subtest: reasoning_content isolado não é conteúdo nem ferramenta
+ok 50 - reasoning_content isolado não é conteúdo nem ferramenta
+  ---
+  duration_ms: 4.5913
+  type: 'test'
+  ...
+# Subtest: campos opcionais null e role assistant redundante são atualizações parciais neutras
+ok 51 - campos opcionais null e role assistant redundante são atualizações parciais neutras
+  ---
+  duration_ms: 37.66021
+  type: 'test'
+  ...
+# Subtest: NIM-like LF: aceita cada possível ponto de divisão em dois chunks
+ok 52 - NIM-like LF: aceita cada possível ponto de divisão em dois chunks
+  ---
+  duration_ms: 110.267166
+  type: 'test'
+  ...
+# Subtest: NIM-like CRLF: aceita cada possível ponto de divisão em dois chunks
+ok 53 - NIM-like CRLF: aceita cada possível ponto de divisão em dois chunks
+  ---
+  duration_ms: 92.866807
+  type: 'test'
+  ...
+# Subtest: NIM-like CR: aceita cada possível ponto de divisão em dois chunks
+ok 54 - NIM-like CR: aceita cada possível ponto de divisão em dois chunks
+  ---
+  duration_ms: 85.941208
+  type: 'test'
+  ...
+# Subtest: NIM-like BOM/comentários/campos SSE: aceita cada possível ponto de divisão em dois chunks
+ok 55 - NIM-like BOM/comentários/campos SSE: aceita cada possível ponto de divisão em dois chunks
+  ---
+  duration_ms: 105.274554
+  type: 'test'
+  ...
+# Subtest: remonta chamadas com campos null e argumentos UTF-8 intercalados por índice
+ok 56 - remonta chamadas com campos null e argumentos UTF-8 intercalados por índice
+  ---
+  duration_ms: 4.626951
+  type: 'test'
+  ...
+# Subtest: event:error nunca vira sucesso, mesmo se data parecer choices vazio ou DONE
+ok 57 - event:error nunca vira sucesso, mesmo se data parecer choices vazio ou DONE
+  ---
+  duration_ms: 18.083159
+  type: 'test'
+  ...
+# Subtest: campo event é reiniciado no próximo evento e último valor prevalece conforme SSE
+ok 58 - campo event é reiniciado no próximo evento e último valor prevalece conforme SSE
+  ---
+  duration_ms: 4.086668
+  type: 'test'
+  ...
+# Subtest: NIM-like incompleto é rejeitado em cada truncamento de bytes antes do DONE delimitado
+ok 59 - NIM-like incompleto é rejeitado em cada truncamento de bytes antes do DONE delimitado
+  ---
+  duration_ms: 91.211586
+  type: 'test'
+  ...
+# Subtest: aceitar null não aceita tipos malformados ou troca de role
+ok 60 - aceitar null não aceita tipos malformados ou troca de role
+  ---
+  duration_ms: 17.807376
+  type: 'test'
+  ...
+# Subtest: dados semânticos após finish continuam rejeitados; role assistant continua obrigatório
+ok 61 - dados semânticos após finish continuam rejeitados; role assistant continua obrigatório
+  ---
+  duration_ms: 0.918058
+  type: 'test'
+  ...
+# Subtest: não inventa id, nome ou argumentos quando metadados são apenas null
+ok 62 - não inventa id, nome ou argumentos quando metadados são apenas null
+  ---
+  duration_ms: 0.637692
+  type: 'test'
+  ...
+# Subtest: reasoning é ignorado: só content integra prévia e mensagem pública
+ok 63 - reasoning é ignorado: só content integra prévia e mensagem pública
+  ---
+  duration_ms: 1.753045
+  type: 'test'
+  ...
+# Subtest: accepts only allowlisted services and invokes fixed read-only commands
+ok 64 - accepts only allowlisted services and invokes fixed read-only commands
+  ---
+  duration_ms: 10.954425
+  type: 'test'
+  ...
+# Subtest: rejects malicious options, shell injection, paths, wildcards and empty templates
+ok 65 - rejects malicious options, shell injection, paths, wildcards and empty templates
+  ---
+  duration_ms: 2.877231
+  type: 'test'
+  ...
+# Subtest: enforces byte limit and service count; ignores placeholders
+ok 66 - enforces byte limit and service count; ignores placeholders
+  ---
+  duration_ms: 5.654068
+  type: 'test'
+  ...
+# Subtest: rejects symlink and hard-linked list files; missing and pending list warn
+ok 67 - rejects symlink and hard-linked list files; missing and pending list warn
+  ---
+  duration_ms: 5.144854
+  type: 'test'
+  ...
+# Subtest: reports process failures and redacts output; propagates emergency stop
+ok 68 - reports process failures and redacts output; propagates emergency stop
+  ---
+  duration_ms: 4.106534
+  type: 'test'
+  ...
+# Subtest: auditoria remove segredos aninhados antes de truncar e não serializa ambiente
+ok 69 - auditoria remove segredos aninhados antes de truncar e não serializa ambiente
+  ---
+  duration_ms: 26.530674
+  type: 'test'
+  ...
+# Subtest: auditoria e estado rejeitam links sem modificar o alvo
+ok 70 - auditoria e estado rejeitam links sem modificar o alvo
+  ---
+  duration_ms: 19.436091
+  type: 'test'
+  ...
+# Subtest: tarefa ausente gera estado/log de erro e próxima tentativa funciona
+ok 71 - tarefa ausente gera estado/log de erro e próxima tentativa funciona
+  ---
+  duration_ms: 22.115031
+  type: 'test'
+  ...
+# Subtest: PARAR criado após ferramenta impede a rodada seguinte da API
+ok 72 - PARAR criado após ferramenta impede a rodada seguinte da API
+  ---
+  duration_ms: 9.287107
+  type: 'test'
+  ...
+# Subtest: falha crítica não é convertida em mensagem para permitir mais ações
+ok 73 - falha crítica não é convertida em mensagem para permitir mais ações
+  ---
+  duration_ms: 2.588843
+  type: 'test'
+  ...
+# Subtest: leitura e listagem simples, omitindo segredos
+ok 74 - leitura e listagem simples, omitindo segredos
+  ---
+  duration_ms: 24.009311
+  type: 'test'
+  ...
+# Subtest: bloqueia traversal, caminho absoluto, segredos, symlinks e binários
+ok 75 - bloqueia traversal, caminho absoluto, segredos, symlinks e binários
+  ---
+  duration_ms: 4.301884
+  type: 'test'
+  ...
+# Subtest: limite de arquivo e rejeição de arquivo grande
+ok 76 - limite de arquivo e rejeição de arquivo grande
+  ---
+  duration_ms: 11.855456
+  type: 'test'
+  ...
+# Subtest: recusa impede escrita e comando
+ok 77 - recusa impede escrita e comando
+  ---
+  duration_ms: 2.545283
+  type: 'test'
+  ...
+# Subtest: escritas confirmadas, backup e replace único
+ok 78 - escritas confirmadas, backup e replace único
+  ---
+  duration_ms: 13.097887
+  type: 'test'
+  ...
+# Subtest: modo leitura bloqueia todas mutações mesmo com chamada direta
+ok 79 - modo leitura bloqueia todas mutações mesmo com chamada direta
+  ---
+  duration_ms: 2.357212
+  type: 'test'
+  ...
+# Subtest: pasta de backup symlink é rejeitada
+ok 80 - pasta de backup symlink é rejeitada
+  ---
+  duration_ms: 5.741237
+  type: 'test'
+  ...
+# Subtest: comando aprovado roda sem chave de API no ambiente
+ok 81 - comando aprovado roda sem chave de API no ambiente
+  ---
+  duration_ms: 11.329548
+  type: 'test'
+  ...
+# Subtest: endpoint só permite TLS ou localhost, sem credenciais
+ok 82 - endpoint só permite TLS ou localhost, sem credenciais
+  ---
+  duration_ms: 0.804029
+  type: 'test'
+  ...
+# Subtest: agente completa rodada com ferramenta e resposta final
+ok 83 - agente completa rodada com ferramenta e resposta final
+  ---
+  duration_ms: 4.893258
+  type: 'test'
+  ...
+# Subtest: máximo de rodadas não executa a última ação
+ok 84 - máximo de rodadas não executa a última ação
+  ---
+  duration_ms: 1.478163
+  type: 'test'
+  ...
+# Subtest: API mock local e CLI somente leitura: integração ponta a ponta
+ok 85 - API mock local e CLI somente leitura: integração ponta a ponta
+  ---
+  duration_ms: 176.131679
+  type: 'test'
+  ...
+# Subtest: API HTTP inválido e truncamento não são repetidos
+ok 86 - API HTTP inválido e truncamento não são repetidos
+  ---
+  duration_ms: 6.919553
+  type: 'test'
+  ...
+# Subtest: CLI help e doctor não exigem rede
+ok 87 - CLI help e doctor não exigem rede
+  ---
+  duration_ms: 130.072847
+  type: 'test'
+  ...
+# Subtest: UTF-8 inválido não pode ser lido ou sobrescrito
+ok 88 - UTF-8 inválido não pode ser lido ou sobrescrito
+  ---
+  duration_ms: 4.766062
+  type: 'test'
+  ...
+# Subtest: ID de ferramenta duplicado é rejeitado antes de executar a rodada
+ok 89 - ID de ferramenta duplicado é rejeitado antes de executar a rodada
+  ---
+  duration_ms: 1.847143
+  type: 'test'
+  ...
+# Subtest: resposta incompleta da API é rejeitada
+ok 90 - resposta incompleta da API é rejeitada
+  ---
+  duration_ms: 1.211177
+  type: 'test'
+  ...
+# Subtest: CLI sem TTY nega escrita pedida pela API
+ok 91 - CLI sem TTY nega escrita pedida pela API
+  ---
+  duration_ms: 149.795573
+  type: 'test'
+  ...
+# Subtest: atomic update creates UTF-8 history with private mode
+ok 92 - atomic update creates UTF-8 history with private mode
+  ---
+  duration_ms: 20.143258
+  type: 'test'
+  ...
+# Subtest: add is no-clobber and undo of an add removes it
+ok 93 - add is no-clobber and undo of an add removes it
+  ---
+  duration_ms: 16.550293
+  type: 'test'
+  ...
+# Subtest: precommit injected failure preserves target and removes staged history
+ok 94 - precommit injected failure preserves target and removes staged history
+  ---
+  duration_ms: 17.843239
+  type: 'test'
+  ...
+# Subtest: detect content, inode, and hard-link conflicts
+ok 95 - detect content, inode, and hard-link conflicts
+  ---
+  duration_ms: 11.522015
+  type: 'test'
+  ...
+# Subtest: reject symlink targets and missing parent directories
+ok 96 - reject symlink targets and missing parent directories
+  ---
+  duration_ms: 4.388477
+  type: 'test'
+  ...
+# Subtest: conflict after staging leaves target and history unchanged
+ok 97 - conflict after staging leaves target and history unchanged
+  ---
+  duration_ms: 12.706352
+  type: 'test'
+  ...
+# Subtest: creates private history directories on a fresh project
+ok 98 - creates private history directories on a fresh project
+  ---
+  duration_ms: 16.142693
+  type: 'test'
+  ...
+# Subtest: preserves executable permission on update
+ok 99 - preserves executable permission on update
+  ---
+  duration_ms: 15.708575
+  type: 'test'
+  ...
+# Subtest: rejects symlink backup directory without leaving staged files
+ok 100 - rejects symlink backup directory without leaving staged files
+  ---
+  duration_ms: 8.437051
+  type: 'test'
+  ...
+# Subtest: rejects substituted parent directory after staging
+ok 101 - rejects substituted parent directory after staging
+  ---
+  duration_ms: 13.366332
+  type: 'test'
+  ...
+# Subtest: stop before commit removes temporary file and backup
+ok 102 - stop before commit removes temporary file and backup
+  ---
+  duration_ms: 8.570374
+  type: 'test'
+  ...
+# Subtest: accepts CRLF and rejects NUL or unpaired surrogate output
+ok 103 - accepts CRLF and rejects NUL or unpaired surrogate output
+  ---
+  duration_ms: 7.439673
+  type: 'test'
+  ...
+# Subtest: --auto solicita preview, mas apply_patch sem TTY é negado e nenhum byte muda
+ok 104 - --auto solicita preview, mas apply_patch sem TTY é negado e nenhum byte muda
+  ---
+  duration_ms: 3389.661259
+  type: 'test'
+  ...
+# Subtest: parses additions and updates, preserving operation metadata
+ok 105 - parses additions and updates, preserving operation metadata
+  ---
+  duration_ms: 3.394075
+  type: 'test'
+  ...
+# Subtest: rejects traversal, duplicates, unsupported directives and malformed or empty hunks
+ok 106 - rejects traversal, duplicates, unsupported directives and malformed or empty hunks
+  ---
+  duration_ms: 0.625311
+  type: 'test'
+  ...
+# Subtest: rejects ambiguous context and enforces ordered, nonoverlapping hunks
+ok 107 - rejects ambiguous context and enforces ordered, nonoverlapping hunks
+  ---
+  duration_ms: 0.992579
+  type: 'test'
+  ...
+# Subtest: applies exact changes preserving terminal LF status; additions always end in LF
+ok 108 - applies exact changes preserving terminal LF status; additions always end in LF
+  ---
+  duration_ms: 2.278038
+  type: 'test'
+  ...
+# Subtest: rejects terminal control characters and malformed unicode; preview is complete and marks missing LF
+ok 109 - rejects terminal control characters and malformed unicode; preview is complete and marks missing LF
+  ---
+  duration_ms: 0.581478
+  type: 'test'
+  ...
+# Subtest: patch preview audit omits complete source patch and diff
+ok 110 - patch preview audit omits complete source patch and diff
+  ---
+  duration_ms: 27.042451
+  type: 'test'
+  ...
+# Subtest: complete diff is rejected instead of truncated when exceeding visual bounds
+ok 111 - complete diff is rejected instead of truncated when exceeding visual bounds
+  ---
+  duration_ms: 10.143679
+  type: 'test'
+  ...
+# Subtest: blank lines are supported and complete diff uses actual -/+ prefixes
+ok 112 - blank lines are supported and complete diff uses actual -/+ prefixes
+  ---
+  duration_ms: 0.476472
+  type: 'test'
+  ...
+# Subtest: C1 and bidi spoofing are rejected before terminal previews
+ok 113 - C1 and bidi spoofing are rejected before terminal previews
+  ---
+  duration_ms: 0.390758
+  type: 'test'
+  ...
+# Subtest: preserved catalog ordering keeps thirteen original tool names and adds only two
+ok 114 - preserved catalog ordering keeps thirteen original tool names and adds only two
+  ---
+  duration_ms: 0.271247
+  type: 'test'
+  ...
+# Subtest: auto cannot bypass effective denial of apply_patch
+ok 115 - auto cannot bypass effective denial of apply_patch
+  ---
+  duration_ms: 4.842777
+  type: 'test'
+  ...
+# Subtest: auto cannot bypass effective denial of write_file
+ok 116 - auto cannot bypass effective denial of write_file
+  ---
+  duration_ms: 3.338961
+  type: 'test'
+  ...
+# Subtest: auto cannot bypass effective denial of replace_text
+ok 117 - auto cannot bypass effective denial of replace_text
+  ---
+  duration_ms: 5.56999
+  type: 'test'
+  ...
+# Subtest: auto cannot bypass effective denial of *
+ok 118 - auto cannot bypass effective denial of *
+  ---
+  duration_ms: 2.8828
+  type: 'test'
+  ...
+# Subtest: manual denial consumes preview without creating files or history
+ok 119 - manual denial consumes preview without creating files or history
+  ---
+  duration_ms: 6.189581
+  type: 'test'
+  ...
+# Subtest: conflict in unselected target during approval prevents selected commit
+ok 120 - conflict in unselected target during approval prevents selected commit
+  ---
+  duration_ms: 6.934971
+  type: 'test'
+  ...
+# Subtest: plan/read-only permits preview but blocks apply even automatic direct calls
+ok 121 - plan/read-only permits preview but blocks apply even automatic direct calls
+  ---
+  duration_ms: 11.975462
+  type: 'test'
+  ...
+# Subtest: TUI patch waits for explicit manual answer "sim"
+ok 122 - TUI patch waits for explicit manual answer "sim"
+  ---
+  duration_ms: 43.047624
+  type: 'test'
+  ...
+# Subtest: TUI patch waits for explicit manual answer "nao"
+ok 123 - TUI patch waits for explicit manual answer "nao"
+  ---
+  duration_ms: 11.19568
+  type: 'test'
+  ...
+# Subtest: TUI patch waits for explicit manual answer ""
+ok 124 - TUI patch waits for explicit manual answer ""
+  ---
+  duration_ms: 9.632565
+  type: 'test'
+  ...
+# Subtest: TUI EOF during patch approval rejects without changes or history
+ok 125 - TUI EOF during patch approval rejects without changes or history
+  ---
+  duration_ms: 7.637788
+  type: 'test'
+  ...
+# Subtest: preview é completa e não altera; aplicação manual consome prévia e altera somente alvo escolhido
+ok 126 - preview é completa e não altera; aplicação manual consome prévia e altera somente alvo escolhido
+  ---
+  duration_ms: 24.818922
+  type: 'test'
+  ...
+# Subtest: bad ids/arguments/targets rejected; policy denial wins over automatic approval
+ok 127 - bad ids/arguments/targets rejected; policy denial wins over automatic approval
+  ---
+  duration_ms: 7.69161
+  type: 'test'
+  ...
+# Subtest: revalida qualquer alvo antes da aprovação; cancelamento/stop não grava
+ok 128 - revalida qualquer alvo antes da aprovação; cancelamento/stop não grava
+  ---
+  duration_ms: 12.684048
+  type: 'test'
+  ...
+# Subtest: caminhos inseguros, pasta ausente, binário e limite da prévia são recusados sem escrita
+ok 129 - caminhos inseguros, pasta ausente, binário e limite da prévia são recusados sem escrita
+  ---
+  duration_ms: 16.241891
+  type: 'test'
+  ...
+# Subtest: patch undo/redo são gerenciados; nova edição limpa redo
+ok 130 - patch undo/redo são gerenciados; nova edição limpa redo
+  ---
+  duration_ms: 35.624698
+  type: 'test'
+  ...
+# Subtest: política opt-in e catálogo efetivo offline não criam estado; arquivo implícito é ignorado
+ok 131 - política opt-in e catálogo efetivo offline não criam estado; arquivo implícito é ignorado
+  ---
+  duration_ms: 248.928881
+  type: 'test'
+  ...
+# Subtest: política inválida, ausente, sensível ou fora projeto falha antes de criar estado ou usar API
+ok 132 - política inválida, ausente, sensível ou fora projeto falha antes de criar estado ou usar API
+  ---
+  duration_ms: 509.221277
+  type: 'test'
+  ...
+# Subtest: deny prevalece --auto e chamada maliciosa direta; snapshot não muda após alterar JSON
+ok 133 - deny prevalece --auto e chamada maliciosa direta; snapshot não muda após alterar JSON
+  ---
+  duration_ms: 1690.496906
+  type: 'test'
+  ...
+# Subtest: ask exige TTY manual mesmo --auto para leituras, escritas e processos
+ok 134 - ask exige TTY manual mesmo --auto para leituras, escritas e processos
+  ---
+  duration_ms: 1685.692924
+  type: 'test'
+  ...
+# Subtest: contexto automático é sanitizado, efêmero e relido em resume; não executa instruções
+ok 135 - contexto automático é sanitizado, efêmero e relido em resume; não executa instruções
+  ---
+  duration_ms: 260.329411
+  type: 'test'
+  ...
+# Subtest: contexto inválido ou read_file deny bloqueia envio; opt-out não lê conteúdo
+ok 136 - contexto inválido ou read_file deny bloqueia envio; opt-out não lê conteúdo
+  ---
+  duration_ms: 403.126103
+  type: 'test'
+  ...
+# Subtest: comandos locais de contexto e permissões não chamam API nem mostram corpo dos arquivos
+ok 137 - comandos locais de contexto e permissões não chamam API nem mostram corpo dos arquivos
+  ---
+  duration_ms: 135.29347
+  type: 'test'
+  ...
+# Subtest: schema restrito, precedence and immutable clone
+ok 138 - schema restrito, precedence and immutable clone
+  ---
+  duration_ms: 3.520792
+  type: 'test'
+  ...
+# Subtest: deny overrides automatic; ask uses control approval; read only survives
+ok 139 - deny overrides automatic; ask uses control approval; read only survives
+  ---
+  duration_ms: 16.443063
+  type: 'test'
+  ...
+# Subtest: policy load via tool read_file and rejects paths outside project
+ok 140 - policy load via tool read_file and rejects paths outside project
+  ---
+  duration_ms: 4.258113
+  type: 'test'
+  ...
+# Subtest: schema rejects every unknown policy tool and accepts all twelve
+ok 141 - schema rejects every unknown policy tool and accepts all twelve
+  ---
+  duration_ms: 0.674769
+  type: 'test'
+  ...
+# Subtest: inspection ask approval and refusal are audited; unknown rejected
+ok 142 - inspection ask approval and refusal are audited; unknown rejected
+  ---
+  duration_ms: 4.367874
+  type: 'test'
+  ...
+# Subtest: deny applies to all twelve; init ask host-approved but deny blocks; replay checks stop first
+ok 143 - deny applies to all twelve; init ask host-approved but deny blocks; replay checks stop first
+  ---
+  duration_ms: 4.136894
+  type: 'test'
+  ...
+# Subtest: ask nas sete inspeções funciona em plan/read-only sem liberar processos
+ok 144 - ask nas sete inspeções funciona em plan/read-only sem liberar processos
+  ---
+  duration_ms: 21.144507
+  type: 'test'
+  ...
+# Subtest: ask nas cinco ações usa aprovação manual e não aprova outra ferramenta por engano
+ok 145 - ask nas cinco ações usa aprovação manual e não aprova outra ferramenta por engano
+  ---
+  duration_ms: 175.816463
+  type: 'test'
+  ...
+# Subtest: auditoria negada registra motivo e falha de auditoria interrompe sem ação
+ok 146 - auditoria negada registra motivo e falha de auditoria interrompe sem ação
+  ---
+  duration_ms: 4.74528
+  type: 'test'
+  ...
+# Subtest: undo e redo são conservadoramente negados pela política de edição
+ok 147 - undo e redo são conservadoramente negados pela política de edição
+  ---
+  duration_ms: 3.139077
+  type: 'test'
+  ...
+# Subtest: política inválida não ecoa JSON privado e exemplo fornecido é válido
+ok 148 - política inválida não ecoa JSON privado e exemplo fornecido é válido
+  ---
+  duration_ms: 1.368845
+  type: 'test'
+  ...
+# Subtest: catálogo vazio omite tools e tool_choice da requisição, sem perder defesa em execute
+ok 149 - catálogo vazio omite tools e tool_choice da requisição, sem perder defesa em execute
+  ---
+  duration_ms: 28.759326
+  type: 'test'
+  ...
+# Subtest: identidade e catálogo offline coerentes com versão e modo
+ok 150 - identidade e catálogo offline coerentes com versão e modo
+  ---
+  duration_ms: 205.761846
+  type: 'test'
+  ...
+# Subtest: busca em subpasta usa caminhos relativos ao projeto, inclusive Unicode
+ok 151 - busca em subpasta usa caminhos relativos ao projeto, inclusive Unicode
+  ---
+  duration_ms: 14.542469
+  type: 'test'
+  ...
+# Subtest: busca literal não interpreta regex nem segue symlinks e arquivos de segredos
+ok 152 - busca literal não interpreta regex nem segue symlinks e arquivos de segredos
+  ---
+  duration_ms: 6.535846
+  type: 'test'
+  ...
+# Subtest: prévia usa proteções reais e não pede aprovação nem escreve
+ok 153 - prévia usa proteções reais e não pede aprovação nem escreve
+  ---
+  duration_ms: 4.572764
+  type: 'test'
+  ...
+# Subtest: alteração durante confirmação cancela sobrescrita e preserva edição externa
+ok 154 - alteração durante confirmação cancela sobrescrita e preserva edição externa
+  ---
+  duration_ms: 4.70496
+  type: 'test'
+  ...
+# Subtest: arquivo criado durante confirmação de criação também é preservado
+ok 155 - arquivo criado durante confirmação de criação também é preservado
+  ---
+  duration_ms: 5.987454
+  type: 'test'
+  ...
+# Subtest: hard links são bloqueados nas leituras e edições dedicadas
+ok 156 - hard links são bloqueados nas leituras e edições dedicadas
+  ---
+  duration_ms: 2.442539
+  type: 'test'
+  ...
+# Subtest: profundidade e contagem de entradas sinalizam truncamento
+ok 157 - profundidade e contagem de entradas sinalizam truncamento
+  ---
+  duration_ms: 701.884646
+  type: 'test'
+  ...
+# Subtest: busca limita o volume de conteúdo e informa resultado parcial
+ok 158 - busca limita o volume de conteúdo e informa resultado parcial
+  ---
+  duration_ms: 51.19157
+  type: 'test'
+  ...
+# Subtest: processos têm timeout e sinalizam truncamento de saída
+ok 159 - processos têm timeout e sinalizam truncamento de saída
+  ---
+  duration_ms: 122.407376
+  type: 'test'
+  ...
+# Subtest: processo não herda NODE_OPTIONS nem chave de API
+ok 160 - processo não herda NODE_OPTIONS nem chave de API
+  ---
+  duration_ms: 37.877445
+  type: 'test'
+  ...
+# Subtest: fluxo completo: localizar, revisar, corrigir e testar código com API simulada
+ok 161 - fluxo completo: localizar, revisar, corrigir e testar código com API simulada
+  ---
+  duration_ms: 163.603736
+  type: 'test'
+  ...
+# Subtest: contexto ausente não cria arquivos; desativado não lê ferramentas
+ok 162 - contexto ausente não cria arquivos; desativado não lê ferramentas
+  ---
+  duration_ms: 10.254745
+  type: 'test'
+  ...
+# Subtest: lê apenas raiz em ordem determinística, sanitiza e recarrega
+ok 163 - lê apenas raiz em ordem determinística, sanitiza e recarrega
+  ---
+  duration_ms: 9.399798
+  type: 'test'
+  ...
+# Subtest: symlinks, hardlinks, UTF-8 inválido e binário interrompem contexto
+ok 164 - symlinks, hardlinks, UTF-8 inválido e binário interrompem contexto
+  ---
+  duration_ms: 6.035601
+  type: 'test'
+  ...
+# Subtest: limites são em bytes, sem truncar silenciosamente
+ok 165 - limites são em bytes, sem truncar silenciosamente
+  ---
+  duration_ms: 5.767888
+  type: 'test'
+  ...
+# Subtest: erros de política, recusa e PARAR nunca são ignorados como arquivo ausente
+ok 166 - erros de política, recusa e PARAR nunca são ignorados como arquivo ausente
+  ---
+  duration_ms: 1.148594
+  type: 'test'
+  ...
+# Subtest: contexto é mensagem user efêmera, não system nem histórico persistido
+ok 167 - contexto é mensagem user efêmera, não system nem histórico persistido
+  ---
+  duration_ms: 1.265552
+  type: 'test'
+  ...
+# Subtest: preview completa usa apenas list_files e project_info sem gravar
+ok 168 - preview completa usa apenas list_files e project_info sem gravar
+  ---
+  duration_ms: 2.57735
+  type: 'test'
+  ...
+# Subtest: conteúdo hostil do manifesto aparece como dado e nunca é executado
+ok 169 - conteúdo hostil do manifesto aparece como dado e nunca é executado
+  ---
+  duration_ms: 0.343997
+  type: 'test'
+  ...
+# Subtest: negação e aprovação ausente nunca inicializam; aprovação precisa ser true
+ok 170 - negação e aprovação ausente nunca inicializam; aprovação precisa ser true
+  ---
+  duration_ms: 2.195122
+  type: 'test'
+  ...
+# Subtest: inicializa somente após aprovação e auditoria não contém o conteúdo
+ok 171 - inicializa somente após aprovação e auditoria não contém o conteúdo
+  ---
+  duration_ms: 0.485831
+  type: 'test'
+  ...
+# Subtest: ORUS.md existente é recusado pela prévia e não é sobrescrito
+ok 172 - ORUS.md existente é recusado pela prévia e não é sobrescrito
+  ---
+  duration_ms: 0.926221
+  type: 'test'
+  ...
+# Subtest: modo somente leitura bloqueia antes de pedir aprovação
+ok 173 - modo somente leitura bloqueia antes de pedir aprovação
+  ---
+  duration_ms: 0.297946
+  type: 'test'
+  ...
+# Subtest: checkStop é verificado antes e depois da confirmação
+ok 174 - checkStop é verificado antes e depois da confirmação
+  ---
+  duration_ms: 0.665874
+  type: 'test'
+  ...
+# Subtest: redação final abrange nomes de scripts e o conteúdo aprovado é exatamente o criado
+ok 175 - redação final abrange nomes de scripts e o conteúdo aprovado é exatamente o criado
+  ---
+  duration_ms: 0.55711
+  type: 'test'
+  ...
+# Subtest: question retorna resposta como tool output sem autorizar escrita/processo nem mudar modo
+ok 176 - question retorna resposta como tool output sem autorizar escrita/processo nem mudar modo
+  ---
+  duration_ms: 12.941688
+  type: 'test'
+  ...
+# Subtest: question respeita deny e ask separado mesmo auto; plan/read-only nunca ganha ações
+ok 177 - question respeita deny e ask separado mesmo auto; plan/read-only nunca ganha ações
+  ---
+  duration_ms: 3.537651
+  type: 'test'
+  ...
+# Subtest: auditoria só contém metadados: nem pergunta, escolhas, resposta ou erro arbitrário
+ok 178 - auditoria só contém metadados: nem pergunta, escolhas, resposta ou erro arbitrário
+  ---
+  duration_ms: 12.383759
+  type: 'test'
+  ...
+# Subtest: PARAR durante question interrompe agente e bloqueia ferramenta seguinte
+ok 179 - PARAR durante question interrompe agente e bloqueia ferramenta seguinte
+  ---
+  duration_ms: 160.042948
+  type: 'test'
+  ...
+# Subtest: CLI sem TTY devolve inputRequired ao modelo sem ler pipe ou inventar resposta, mesmo --auto
+ok 180 - CLI sem TTY devolve inputRequired ao modelo sem ler pipe ou inventar resposta, mesmo --auto
+  ---
+  duration_ms: 1699.282237
+  type: 'test'
+  ...
+# Subtest: entrada indisponível prevalece sobre espera humana: ask retorna inputRequired sem callback
+ok 181 - entrada indisponível prevalece sobre espera humana: ask retorna inputRequired sem callback
+  ---
+  duration_ms: 3.419954
+  type: 'test'
+  ...
+# Subtest: definition and validation reject overlimits and extra fields
+ok 182 - definition and validation reject overlimits and extra fields
+  ---
+  duration_ms: 1.618635
+  type: 'test'
+  ...
+# Subtest: choice by number or label, and free text always works
+ok 183 - choice by number or label, and free text always works
+  ---
+  duration_ms: 2.515396
+  type: 'test'
+  ...
+# Subtest: noninteractive returns inputRequired without asking; cancel forms are explicit
+ok 184 - noninteractive returns inputRequired without asking; cancel forms are explicit
+  ---
+  duration_ms: 0.569121
+  type: 'test'
+  ...
+# Subtest: EOF is inputRequired and stop check aborts pending ask
+ok 185 - EOF is inputRequired and stop check aborts pending ask
+  ---
+  duration_ms: 151.315344
+  type: 'test'
+  ...
+# Subtest: response is never emitted and prompt controls are scrubbed
+ok 186 - response is never emitted and prompt controls are scrubbed
+  ---
+  duration_ms: 0.817066
+  type: 'test'
+  ...
+# Subtest: empty and oversized responses return explicit errors; answers and selected labels are sanitized
+ok 187 - empty and oversized responses return explicit errors; answers and selected labels are sanitized
+  ---
+  duration_ms: 0.901911
+  type: 'test'
+  ...
+# Subtest: PARAR é detectado antes de qualquer efeito, inclusive symlink pendente
+ok 188 - PARAR é detectado antes de qualquer efeito, inclusive symlink pendente
+  ---
+  duration_ms: 10.266063
+  type: 'test'
+  ...
+# Subtest: runtime protege arquivos, redige segredos e persiste estado/report
+ok 189 - runtime protege arquivos, redige segredos e persiste estado/report
+  ---
+  duration_ms: 16.062111
+  type: 'test'
+  ...
+# Subtest: recusa diretórios symlink para logs e backups
+ok 190 - recusa diretórios symlink para logs e backups
+  ---
+  duration_ms: 5.19039
+  type: 'test'
+  ...
+# Subtest: daemon conta falha e segue para próxima rodada, relê arquivo tarefa
+ok 191 - daemon conta falha e segue para próxima rodada, relê arquivo tarefa
+  ---
+  duration_ms: 18.821445
+  type: 'test'
+  ...
+# Subtest: PARAR verificado entre ciclos impede a segunda execução
+ok 192 - PARAR verificado entre ciclos impede a segunda execução
+  ---
+  duration_ms: 8.843569
+  type: 'test'
+  ...
+# Subtest: intervalo mínimo validado e estado malformado não executa tarefa
+ok 193 - intervalo mínimo validado e estado malformado não executa tarefa
+  ---
+  duration_ms: 3.915823
+  type: 'test'
+  ...
+# Subtest: list/load não criam diretórios; save cria, lista metadados e retoma sem expor conteúdo
+ok 194 - list/load não criam diretórios; save cria, lista metadados e retoma sem expor conteúdo
+  ---
+  duration_ms: 24.632478
+  type: 'test'
+  ...
+# Subtest: isolamento de projeto e sanitização síncrona antes de persistir
+ok 195 - isolamento de projeto e sanitização síncrona antes de persistir
+  ---
+  duration_ms: 11.849351
+  type: 'test'
+  ...
+# Subtest: rejeita IDs, mensagens inválidas, system, chamadas pendentes/correlacionamento inválido e tamanho excessivo
+ok 196 - rejeita IDs, mensagens inválidas, system, chamadas pendentes/correlacionamento inválido e tamanho excessivo
+  ---
+  duration_ms: 14.222143
+  type: 'test'
+  ...
+# Subtest: rejeita symlink e hardlink como arquivo de sessão e symlink em .orus
+ok 197 - rejeita symlink e hardlink como arquivo de sessão e symlink em .orus
+  ---
+  duration_ms: 9.903439
+  type: 'test'
+  ...
+# Subtest: load/list rejeitam permissões abertas e diretório de sessões inseguro
+ok 198 - load/list rejeitam permissões abertas e diretório de sessões inseguro
+  ---
+  duration_ms: 6.102943
+  type: 'test'
+  ...
+# Subtest: metadados não restauram permissões e diretório pai gravável por terceiros é recusado
+ok 199 - metadados não restauram permissões e diretório pai gravável por terceiros é recusado
+  ---
+  duration_ms: 8.084168
+  type: 'test'
+  ...
+# Subtest: redige segredo reconstruído ao remover ANSI; OSC pendente e CR não chegam ao terminal
+ok 200 - redige segredo reconstruído ao remover ANSI; OSC pendente e CR não chegam ao terminal
+  ---
+  duration_ms: 8.502281
+  type: 'test'
+  ...
+# Subtest: segredo longo dividido por cada posição não vaza nem parcialmente
+ok 201 - segredo longo dividido por cada posição não vaza nem parcialmente
+  ---
+  duration_ms: 9.651907
+  type: 'test'
+  ...
+# Subtest: limite de prévia falha fechado e não libera cauda pendente
+ok 202 - limite de prévia falha fechado e não libera cauda pendente
+  ---
+  duration_ms: 3.291322
+  type: 'test'
+  ...
+# Subtest: known secrets split at every character and across newline never leak
+ok 203 - known secrets split at every character and across newline never leak
+  ---
+  duration_ms: 4.780155
+  type: 'test'
+  ...
+# Subtest: credential assignments and bearer token are redacted across character chunks
+ok 204 - credential assignments and bearer token are redacted across character chunks
+  ---
+  duration_ms: 1.188989
+  type: 'test'
+  ...
+# Subtest: terminal CSI/OSC, C1 and bidi controls split across chunks do not reach callbacks
+ok 205 - terminal CSI/OSC, C1 and bidi controls split across chunks do not reach callbacks
+  ---
+  duration_ms: 1.11267
+  type: 'test'
+  ...
+# Subtest: discard never flushes withheld text; finish flushes sanitized remainder
+ok 206 - discard never flushes withheld text; finish flushes sanitized remainder
+  ---
+  duration_ms: 0.288811
+  type: 'test'
+  ...
+# Subtest: custom sanitizer prefix instability fails closed; terminal helper strips controls
+ok 207 - custom sanitizer prefix instability fails closed; terminal helper strips controls
+  ---
+  duration_ms: 0.840617
+  type: 'test'
+  ...
+# Subtest: streaming é opt-in explícito; última flag prevalece e não muda aprovações
+ok 208 - streaming é opt-in explícito; última flag prevalece e não muda aprovações
+  ---
+  duration_ms: 1.57084
+  type: 'test'
+  ...
+# Subtest: completion envia stream:true e mantém o contrato; JSON é fallback passivo na mesma resposta
+ok 209 - completion envia stream:true e mantém o contrato; JSON é fallback passivo na mesma resposta
+  ---
+  duration_ms: 6.869583
+  type: 'test'
+  ...
+# Subtest: SSE validado produz prévia e resposta sem duplicar onText
+ok 210 - SSE validado produz prévia e resposta sem duplicar onText
+  ---
+  duration_ms: 3.833361
+  type: 'test'
+  ...
+# Subtest: ferramentas somente depois de DONE, com argumentos remontados e uma execução
+ok 211 - ferramentas somente depois de DONE, com argumentos remontados e uma execução
+  ---
+  duration_ms: 3.553154
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em sem DONE
+ok 212 - não executa ferramentas em sem DONE
+  ---
+  duration_ms: 1.309654
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em DONE sem delimitador
+ok 213 - não executa ferramentas em DONE sem delimitador
+  ---
+  duration_ms: 0.843351
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em JSON quebrado
+ok 214 - não executa ferramentas em JSON quebrado
+  ---
+  duration_ms: 1.003563
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em erro provider
+ok 215 - não executa ferramentas em erro provider
+  ---
+  duration_ms: 1.394683
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em length
+ok 216 - não executa ferramentas em length
+  ---
+  duration_ms: 0.918625
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em content_filter
+ok 217 - não executa ferramentas em content_filter
+  ---
+  duration_ms: 1.02658
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em argumentos incompletos
+ok 218 - não executa ferramentas em argumentos incompletos
+  ---
+  duration_ms: 0.756372
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em segunda chamada inválida
+ok 219 - não executa ferramentas em segunda chamada inválida
+  ---
+  duration_ms: 0.585863
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em dados após finish
+ok 220 - não executa ferramentas em dados após finish
+  ---
+  duration_ms: 0.681821
+  type: 'test'
+  ...
+# Subtest: não executa ferramentas em ids duplicados
+ok 221 - não executa ferramentas em ids duplicados
+  ---
+  duration_ms: 0.75283
+  type: 'test'
+  ...
+# Subtest: JSON legado valida todos os argumentos antes da primeira execução
+ok 222 - JSON legado valida todos os argumentos antes da primeira execução
+  ---
+  duration_ms: 0.482856
+  type: 'test'
+  ...
+# Subtest: cancelamento externo interrompe SSE pendente sem repetição
+ok 223 - cancelamento externo interrompe SSE pendente sem repetição
+  ---
+  duration_ms: 21.335343
+  type: 'test'
+  ...
+# Subtest: PARAR é verificado durante resposta pendente, não só entre rodadas
+ok 224 - PARAR é verificado durante resposta pendente, não só entre rodadas
+  ---
+  duration_ms: 22.092353
+  type: 'test'
+  ...
+# Subtest: timeout e falha HTTP não repetem nem expõem o corpo da API
+ok 225 - timeout e falha HTTP não repetem nem expõem o corpo da API
+  ---
+  duration_ms: 21.450003
+  type: 'test'
+  ...
+# Subtest: CLI localhost mostra texto antes de DONE, redige segredo e salva apenas mensagem completa
+ok 226 - CLI localhost mostra texto antes de DONE, redige segredo e salva apenas mensagem completa
+  ---
+  duration_ms: 151.651265
+  type: 'test'
+  ...
+# Subtest: CLI PARAR cancela conexão travada e não executa escrita proposta
+ok 227 - CLI PARAR cancela conexão travada e não executa escrita proposta
+  ---
+  duration_ms: 289.749942
+  type: 'test'
+  ...
+# Subtest: parses split UTF-8 and mixed SSE delimiters; returns usage and raw preview fragments
+ok 228 - parses split UTF-8 and mixed SSE delimiters; returns usage and raw preview fragments
+  ---
+  duration_ms: 35.051103
+  type: 'test'
+  ...
+# Subtest: assembles indexed tool-call fragments and validates JSON arguments
+ok 229 - assembles indexed tool-call fragments and validates JSON arguments
+  ---
+  duration_ms: 1.464754
+  type: 'test'
+  ...
+# Subtest: accepts usage-only frames and multiline data events
+ok 230 - accepts usage-only frames and multiline data events
+  ---
+  duration_ms: 0.655869
+  type: 'test'
+  ...
+# Subtest: rejects truncation, malformed JSON, provider errors, bad finish and invalid tool arguments
+ok 231 - rejects truncation, malformed JSON, provider errors, bad finish and invalid tool arguments
+  ---
+  duration_ms: 2.284638
+  type: 'test'
+  ...
+# Subtest: rejects invalid choice index and more than sixteen tool indexes
+ok 232 - rejects invalid choice index and more than sixteen tool indexes
+  ---
+  duration_ms: 1.491137
+  type: 'test'
+  ...
+# Subtest: returns immediately on DONE without waiting for stream EOF
+ok 233 - returns immediately on DONE without waiting for stream EOF
+  ---
+  duration_ms: 0.647371
+  type: 'test'
+  ...
+# Subtest: abort cancels a pending reader
+ok 234 - abort cancels a pending reader
+  ---
+  duration_ms: 0.724643
+  type: 'test'
+  ...
+# Subtest: exige delimitador do evento DONE e rejeita dados após finish
+ok 235 - exige delimitador do evento DONE e rejeita dados após finish
+  ---
+  duration_ms: 0.960085
+  type: 'test'
+  ...
+# Subtest: UTF-8 malformado e limite de 2 MiB falham e cancelam leitura
+ok 236 - UTF-8 malformado e limite de 2 MiB falham e cancelam leitura
+  ---
+  duration_ms: 0.817858
+  type: 'test'
+  ...
+# Subtest: DONE fecha conexão aberta e libera o reader
+ok 237 - DONE fecha conexão aberta e libera o reader
+  ---
+  duration_ms: 0.748158
+  type: 'test'
+  ...
+# Subtest: argumentos não objeto, IDs duplicados e tipo de chamada inválido são rejeitados
+ok 238 - argumentos não objeto, IDs duplicados e tipo de chamada inválido são rejeitados
+  ---
+  duration_ms: 1.305069
+  type: 'test'
+  ...
+# Subtest: aceita CR isolado terminando DONE no EOF
+ok 239 - aceita CR isolado terminando DONE no EOF
+  ---
+  duration_ms: 0.343457
+  type: 'test'
+  ...
+# Subtest: falha de rede não propaga mensagem bruta e libera o reader
+ok 240 - falha de rede não propaga mensagem bruta e libera o reader
+  ---
+  duration_ms: 0.55457
+  type: 'test'
+  ...
+# Subtest: TUI só ativa por flag e não altera as restrições de auto, leitura e ciclo
+ok 241 - TUI só ativa por flag e não altera as restrições de auto, leitura e ciclo
+  ---
+  duration_ms: 1.753598
+  type: 'test'
+  ...
+# Subtest: catálogo com --tui continua JSON offline puro de 13 ou oito ferramentas
+ok 242 - catálogo com --tui continua JSON offline puro de 13 ou oito ferramentas
+  ---
+  duration_ms: 141.597006
+  type: 'test'
+  ...
+# Subtest: prévia sem TTY explica a limitação sem API, credenciais ou arquivos operacionais
+ok 243 - prévia sem TTY explica a limitação sem API, credenciais ou arquivos operacionais
+  ---
+  duration_ms: 64.069991
+  type: 'test'
+  ...
+# Subtest: fallback --tui sem TTY mantém aprovação manual negada para escrita e testes
+ok 244 - fallback --tui sem TTY mantém aprovação manual negada para escrita e testes
+  ---
+  duration_ms: 157.581172
+  type: 'test'
+  ...
+# Subtest: canUseTui requires two TTYs and excludes dumb terminal and NO_COLOR
+ok 245 - canUseTui requires two TTYs and excludes dumb terminal and NO_COLOR
+  ---
+  duration_ms: 2.71587
+  type: 'test'
+  ...
+# Subtest: renders black/gold ANSI frame, scrubs hostile controls and bounds history
+ok 246 - renders black/gold ANSI frame, scrubs hostile controls and bounds history
+  ---
+  duration_ms: 465.188007
+  type: 'test'
+  ...
+# Subtest: sanitizer failure omits original secret; bidi and ANSI controls are removed
+ok 247 - sanitizer failure omits original secret; bidi and ANSI controls are removed
+  ---
+  duration_ms: 1.520928
+  type: 'test'
+  ...
+# Subtest: short viewport keeps metadata, body, status and question visible
+ok 248 - short viewport keeps metadata, body, status and question visible
+  ---
+  duration_ms: 3.856306
+  type: 'test'
+  ...
+# Subtest: question uses SIGINT interface event and cleanup restores terminal; EOF rejects pending
+ok 249 - question uses SIGINT interface event and cleanup restores terminal; EOF rejects pending
+  ---
+  duration_ms: 2.937501
+  type: 'test'
+  ...
+# Subtest: Ctrl+C readline SIGINT invokes interrupt callback with status 130 and cleans up
+ok 250 - Ctrl+C readline SIGINT invokes interrupt callback with status 130 and cleans up
+  ---
+  duration_ms: 0.964449
+  type: 'test'
+  ...
+# Subtest: default tool count and explicit fake-TTY frame remain colored
+ok 251 - default tool count and explicit fake-TTY frame remain colored
+  ---
+  duration_ms: 0.59423
+  type: 'test'
+  ...
+# Subtest: Ctrl+D fecha o readline, rejeita a pergunta e restaura a tela
+ok 252 - Ctrl+D fecha o readline, rejeita a pergunta e restaura a tela
+  ---
+  duration_ms: 1.089979
+  type: 'test'
+  ...
+# Subtest: caminho longo não oculta modelo, modo, ferramentas ou cursor da pergunta
+ok 253 - caminho longo não oculta modelo, modo, ferramentas ou cursor da pergunta
+  ---
+  duration_ms: 1.338194
+  type: 'test'
+  ...
+# Subtest: setContext atualiza modo e catálogo no painel sem alterar pergunta/aprovação
+ok 254 - setContext atualiza modo e catálogo no painel sem alterar pergunta/aprovação
+  ---
+  duration_ms: 1.849572
+  type: 'test'
+  ...
+# Subtest: sensitive question is not echoed or retained in readline history; abort clears edited text and listener
+ok 255 - sensitive question is not echoed or retained in readline history; abort clears edited text and listener
+  ---
+  duration_ms: 2.138871
+  type: 'test'
+  ...
+# Subtest: catálogo contém exatamente 15 ferramentas e mantém os cinco schemas base
+ok 256 - catálogo contém exatamente 15 ferramentas e mantém os cinco schemas base
+  ---
+  duration_ms: 3.265013
+  type: 'test'
+  ...
+# Subtest: catálogo somente leitura conserva nove ferramentas, removendo as seis mutáveis
+ok 257 - catálogo somente leitura conserva nove ferramentas, removendo as seis mutáveis
+  ---
+  duration_ms: 7.600978
+  type: 'test'
+  ...
+# Subtest: automatic approval executa apenas testes indicados e registra args/result/aprovação
+ok 258 - automatic approval executa apenas testes indicados e registra args/result/aprovação
+  ---
+  duration_ms: 248.715747
+  type: 'test'
+  ...
+# Subtest: negação manual não inicia processo e a decisão fica auditada
+ok 259 - negação manual não inicia processo e a decisão fica auditada
+  ---
+  duration_ms: 6.0118
+  type: 'test'
+  ...
+# Subtest: PARAR criado durante aprovação interrompe antes de iniciar processo e propaga EmergencyStop
+ok 260 - PARAR criado durante aprovação interrompe antes de iniciar processo e propaga EmergencyStop
+  ---
+  duration_ms: 5.233628
+  type: 'test'
+  ...
+# Subtest: SafetyError lançado pelo aprovador propaga sem ser convertido em falso sucesso
+ok 261 - SafetyError lançado pelo aprovador propaga sem ser convertido em falso sucesso
+  ---
+  duration_ms: 4.112267
+  type: 'test'
+  ...
+# Subtest: ferramentas novas são somente prévia/leitura, auditam not_required e não alteram o projeto
+ok 262 - ferramentas novas são somente prévia/leitura, auditam not_required e não alteram o projeto
+  ---
+  duration_ms: 5.030664
+  type: 'test'
+  ...
+# Subtest: prévia/read_lines podem revelar segredo ao chamador, mas log persistente o redige ou omite
+ok 263 - prévia/read_lines podem revelar segredo ao chamador, mas log persistente o redige ou omite
+  ---
+  duration_ms: 8.775418
+  type: 'test'
+  ...
+# Subtest: plan publica oito ferramentas; pedidos maliciosos para escrita/processos são ferramentas indisponíveis, inclusive --auto
+ok 264 - plan publica oito ferramentas; pedidos maliciosos para escrita/processos são ferramentas indisponíveis, inclusive --auto
+  ---
+  duration_ms: 1708.611556
+  type: 'test'
+  ...
+# Subtest: sessões opt-in, save de mensagens/resultados, resume reenvia histórico e sessão nova recebe ID distinto
+ok 265 - sessões opt-in, save de mensagens/resultados, resume reenvia histórico e sessão nova recebe ID distinto
+  ---
+  duration_ms: 536.647087
+  type: 'test'
+  ...
+# Subtest: list sessions é offline, init sem TTY não grava mesmo com auto; init existente recusa
+ok 266 - list sessions é offline, init sem TTY não grava mesmo com auto; init existente recusa
+  ---
+  duration_ms: 201.992502
+  type: 'test'
+  ...
+# Subtest: redação de segredo em conteúdo persistido e saída; resume não restaura build; read-only não pode trocar modo
+ok 267 - redação de segredo em conteúdo persistido e saída; resume não restaura build; read-only não pode trocar modo
+  ---
+  duration_ms: 323.814071
+  type: 'test'
+  ...
+# Subtest: comandos locais /mode e /session não chamam API; argumentos inválidos e ciclo não relaxam salvaguardas
+ok 268 - comandos locais /mode e /session não chamam API; argumentos inválidos e ciclo não relaxam salvaguardas
+  ---
+  duration_ms: 138.979067
+  type: 'test'
+  ...
+# Subtest: catálogo offline respeita plan sem gravar estado e init redige segredos da prévia
+ok 269 - catálogo offline respeita plan sem gravar estado e init redige segredos da prévia
+  ---
+  duration_ms: 137.245265
+  type: 'test'
+  ...
+# Subtest: resultados completos de ferramentas são persistidos e retomados sem restaurar permissões
+ok 270 - resultados completos de ferramentas são persistidos e retomados sem restaurar permissões
+  ---
+  duration_ms: 295.672036
+  type: 'test'
+  ...
+# Subtest: plan e --read-only bloqueiam os cinco mutantes, inclusive execução direta; build expõe treze definitions
+ok 271 - plan e --read-only bloqueiam os cinco mutantes, inclusive execução direta; build expõe treze definitions
+  ---
+  duration_ms: 30.010727
+  type: 'test'
+  ...
+# Subtest: write/replace e undo/redo revertem apenas edições gerenciadas; criar remove e refaz; nova edição limpa redo
+ok 272 - write/replace e undo/redo revertem apenas edições gerenciadas; criar remove e refaz; nova edição limpa redo
+  ---
+  duration_ms: 17.702934
+  type: 'test'
+  ...
+# Subtest: negação não altera arquivo; conflito externo bloqueia replay sem alteração
+ok 273 - negação não altera arquivo; conflito externo bloqueia replay sem alteração
+  ---
+  duration_ms: 8.204837
+  type: 'test'
+  ...
+# Subtest: histórico não é criado por shell e undo nunca reverte efeitos do shell; controlApprove é independente de approve
+ok 274 - histórico não é criado por shell e undo nunca reverte efeitos do shell; controlApprove é independente de approve
+  ---
+  duration_ms: 7.828435
+  type: 'test'
+  ...
+# Subtest: checkStop é consultado depois da aprovação e antes de write e undo
+ok 275 - checkStop é consultado depois da aprovação e antes de write e undo
+  ---
+  duration_ms: 4.822968
+  type: 'test'
+  ...
+# Subtest: symlink e hardlink não podem contornar caminhos protegidos em undo nem redo
+ok 276 - symlink e hardlink não podem contornar caminhos protegidos em undo nem redo
+  ---
+  duration_ms: 9.205129
+  type: 'test'
+  ...
+# Subtest: initializeInstruction é create-only e sua criação pode ser desfeita pelo histórico
+ok 277 - initializeInstruction é create-only e sua criação pode ser desfeita pelo histórico
+  ---
+  duration_ms: 3.64222
+  type: 'test'
+  ...
+1..277
+# tests 277
+# suites 0
+# pass 277
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5776.678089

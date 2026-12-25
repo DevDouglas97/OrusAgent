@@ -1,0 +1,11 @@
+[Unit]
+Description=Orus: observação a cada 30 min (oneshot; sem processo residente)
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+Persistent=yes
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

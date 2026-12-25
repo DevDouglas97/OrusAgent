@@ -1,0 +1,89 @@
+{
+  "version": "0.2.21",
+  "variant": "bônus: mapa do projeto sem gastar token",
+  "baseVersion": "0.2.20",
+  "syntaxCheckedAllModules": true,
+  "toolCount": 15,
+  "realApiTestedThisRevision": false,
+  "realCredentialsAccessedOrIncluded": false,
+  "zinoAccessedInstalledTestedOrModified": false,
+  "systemdInstalledOrStarted": false,
+  "npmDependencies": false,
+  "bundledRuntime": false,
+  "retry": {
+    "defaultApiAttempts": 1,
+    "maxApiAttempts": 3,
+    "eligibleHttpStatus": [
+      429,
+      502,
+      503,
+      504
+    ],
+    "initialBackoffMs": 1600,
+    "totalTimeoutMs": 120000,
+    "retryTransportErrors": false,
+    "retryPartialResponses": false,
+    "retryLocalTools": false,
+    "retryAfterImplemented": true,
+    "providerIdempotencyGuaranteed": false,
+    "optInRetry500": true
+  },
+  "modifiedFiles": [
+    "bin/orus.mjs",
+    "src/config.mjs",
+    "src/identity.mjs",
+    "package.json",
+    "README.md",
+    "CHANGELOG.md",
+    "BUILD-INFO.json"
+  ],
+  "addedFiles": [
+    "src/mapa.mjs",
+    "test/mapa-0.2.21.test.mjs"
+  ],
+  "testsThisRevision": {
+    "total": 529,
+    "pass": 529,
+    "fail": 0,
+    "ranAsNonRoot": true,
+    "command": "node --test (umask 022)",
+    "note": "Reconferida em 2026-12-24 na correção de documentação: 529/529. Com umask 0007, 1 teste de permissão executável falha por artefato do ambiente (0o751 vira 0o750), não do código."
+  },
+  "toolCountWithSkills": 16,
+  "failover": {
+    "flag": "--providers",
+    "strategies": [
+      "failover",
+      "round-robin"
+    ],
+    "switchOn": [
+      "429",
+      "500",
+      "502",
+      "503",
+      "504",
+      "401/403 (auth, pausa longa)",
+      "timeout",
+      "connection"
+    ],
+    "noSwitchOn": [],
+    "keysInFile": false,
+    "defaultMaxSwitches": 3,
+    "defaultCooldownSeconds": 120
+  },
+  "pythonSupport": {
+    "checkSyntax": "python3 -I -B -c compile()",
+    "runTests": "python3 -B -m unittest -v",
+    "externalPackages": false,
+    "validatedWithPython": "3.13"
+  },
+  "tui": {
+    "eye": true,
+    "eyeMinColumns": 64,
+    "eyeMinRows": 14,
+    "disableEnv": "ORUS_NO_EYE",
+    "freezeEnv": "ORUS_NO_ANIMATION"
+  },
+  "docsRevision": "2026-12-24: README, deploy/LEIA-ME.md, ESPECIFICACAO.md e BUILD-INFO.json alinhados ao comportamento 0.2.17-0.2.21; nenhum código alterado nesta revisão de documentação.",
+  "publicationRevision": "2026-12-25: README ajustado para o GitHub (início rápido, requisitos Linux/Node 22, estado no Zino HD), imagens da TUI 0.2.21 em docs/images/ geradas da saída ANSI real do --tui-demo e PREVIA-TUI.png histórica substituída; nenhum código do agente alterado."
+}

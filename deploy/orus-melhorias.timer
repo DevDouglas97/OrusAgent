@@ -1,0 +1,11 @@
+[Unit]
+Description=Orus: melhorias a cada 1 h (oneshot; NÃO ativar sem revisar relatórios)
+
+[Timer]
+OnBootSec=15min
+OnUnitActiveSec=1h
+Persistent=yes
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,5 @@
+# Lista pendente: adicione somente unidades .service autorizadas, uma por linha.
+# Exemplos comentados (não são coletados):
+# sshd.service
+# nginx.service
+# Não inclua opções, caminhos, curingas ou comandos.

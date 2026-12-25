@@ -1,0 +1,42 @@
+# Orus — observação somente leitura de serviços (sem --auto, sem escrita, sem shell do modelo).
+[Unit]
+Description=Orus: observação read-only de serviços (homelab)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=oneshot
+User=orus
+Group=orus
+EnvironmentFile=/etc/orus/orus.env
+WorkingDirectory=/srv/orus/projeto
+ExecStart=/usr/bin/node --max-old-space-size=256 /opt/orus/bin/orus.mjs --project /srv/orus/projeto --read-only --ciclo 1800 --uma-vez --tarefa-arquivo /etc/orus/observacao.txt
+TimeoutStopSec=30
+KillMode=control-group
+UMask=0077
+
+# Endurecimento: sem root, sem escrita fora do projeto, sem privilégios novos.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/orus/projeto
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=1G
+MemoryHigh=512M
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+Environment=UV_THREADPOOL_SIZE=2
+TasksMax=128
+

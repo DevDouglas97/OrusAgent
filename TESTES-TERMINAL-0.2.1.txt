@@ -1,0 +1,11 @@
+REGISTRO HISTÓRICO 0.2.1 — não é o resultado da release atual.
+
+Orus 0.2.1 — testes reais de terminal no sandbox, Node 22.22.1
+
+OK: Prévia offline: preto/dourado, entrada editada, resize e PgUp/PgDn; sem arquivos/API.
+OK: Ctrl+C real do PTY: saída 130, tela/cursor e modo canônico restaurados.
+OK: Ctrl+D real do PTY: saída 0 e restauração do terminal, sem promessa pendente.
+OK: Aprovação real por PTY: manual-enter-denied; 12 ferramentas, auditoria correta, ANSI remoto removido.
+OK: Aprovação real por PTY: manual-sim; 12 ferramentas, auditoria correta, ANSI remoto removido.
+
+A API é simulada em localhost. Sem acesso ao Zino-HD. Python é apenas ferramenta do sandbox, não dependência do Orus ou do ZIP.

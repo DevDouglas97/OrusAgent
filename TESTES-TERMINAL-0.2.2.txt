@@ -1,0 +1,10 @@
+Orus 0.2.2 — smoke de terminal real no Sandbox
+
+Node 22.22.1 / Linux PTY real / mock HTTP localhost
+PASS: TUI plan→build (12 ferramentas), init prévia+sim, write+sim, undo+sim, redo+sim, nova/listagem de sessões, retorno plan e saída limpa.
+PASS: --init --auto offline exige sim; Enter vazio nega sem arquivos, sim cria ORUS.md e auditoria; zero chamadas à API nesse comando.
+PASS: 2 chamadas mock para edição; 2 sessões 0600 em pasta0700; log manual nos quatro controles; Zino intocado.
+
+PTY Linux 160x40, stdin/stdout TTY; Python padrão como harness externo de validação, não dependência do runtime Orus. Aprovações enviadas explicitamente por teste local em fixtures descartáveis. Nenhum provedor, serviço ou hardware real acessado.
+
+A prévia PREVIA-TUI.png permanece histórica 0.2.1. Testes de streams TTY, sinais, paginação, fallback e limpeza também integram node --test.

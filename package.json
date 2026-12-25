@@ -1,0 +1,29 @@
+{
+  "name": "orus-agent",
+  "version": "0.2.21",
+  "description": "Agente de programação para terminal em Node.js puro, sem dependências npm, com aprovação manual e verificação antes de declarar pronto",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "orus": "./bin/orus.mjs"
+  },
+  "scripts": {
+    "start": "node bin/orus.mjs",
+    "test": "node --test"
+  },
+  "orus": {
+    "baseVersion": "0.2.0",
+    "codingBaseVersion": "0.1.2",
+    "variant": "homelab-checks-operational-sanitizer-15tools",
+    "toolCount": 15
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DevDouglas97/OrusAgent.git"
+  },
+  "homepage": "https://github.com/DevDouglas97/OrusAgent"
+}

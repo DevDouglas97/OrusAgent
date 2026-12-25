@@ -1,0 +1,29 @@
+Orus 0.2.4 | Linux PTY real | Node 22.22.1 | API mock localhost | sem credenciais reais
+PASS CLI / number / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / text / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / cancel / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / ask / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / noauth / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / eof / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS CLI / ctrlc / exit=130 / requests=1 / sem escrita ou resposta nos logs
+PASS CLI / stop / exit=0 / requests=1 / sem escrita ou resposta nos logs
+PASS CLI / cycle / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / number / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / text / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / cancel / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / ask / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / noauth / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / eof / exit=0 / requests=2 / sem escrita ou resposta nos logs
+PASS TUI / ctrlc / exit=130 / requests=1 / sem escrita ou resposta nos logs
+PASS TUI / stop / exit=0 / requests=1 / sem escrita ou resposta nos logs
+PASS TUI / cycle / exit=0 / requests=2 / sem escrita ou resposta nos logs
+18/18 cenários passaram; sem acesso ao Zino-HD ou systemd.
+
+Orus 0.2.4 | PTY Linux real | Node 22.22.1 | HTTP localhost mock | sem API real
+PASS CLI / plan / read_file ask + --auto / resposta=sim / requests=2 / audit=manual
+PASS CLI / build / write_file ask + --auto / resposta=nao / requests=2 / audit=denied
+PASS TUI / plan / read_file ask + --auto / resposta=sim / requests=2 / audit=manual
+PASS TUI / build / write_file ask + --auto / resposta=nao / requests=2 / audit=denied
+4/4 cenários passaram; arquivos temporários removidos; sem acesso ao Zino, rede remota ou systemd.
+
+Total: 22/22 cenários PTY aprovados no código-fonte.

@@ -1,0 +1,5 @@
+PASS fixture sintética: role null rejeitado 0.2.5 / aceito 0.2.6
+PASS fixture sintética: tool_calls null rejeitado 0.2.5 / aceito 0.2.6
+PASS fixture sintética: assistant repetido rejeitado 0.2.5 / aceito 0.2.6
+PASS fixture sintética: metadados de ferramenta null rejeitado 0.2.5 / aceito 0.2.6
+Sem API real, sem captura real do provedor.

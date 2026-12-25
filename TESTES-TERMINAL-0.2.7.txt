@@ -1,0 +1,8 @@
+PASS PTY real: sim; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: nao; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: empty; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: eof; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: interrupt; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: conflict; manual, diff, bytes, histórico e restauração confirmados
+PASS PTY real: pageup; manual, diff, bytes, histórico e restauração confirmados
+7/7 cenários PTY real passaram; sem API externa.

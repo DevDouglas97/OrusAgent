@@ -1,0 +1,43 @@
+Orus 0.2.9 — reprodução local, sem API real
+
+Requer Linux e Node.js 22.22.1. Não é necessário npm install, segredo ou rede externa.
+
+node --version
+node --test
+python3 scripts/validate-patch-pty.py /caminho/absoluto/node-v22.22.1/bin/node
+node bin/orus.mjs --version
+node bin/orus.mjs --tools
+node bin/orus.mjs --read-only --tools
+node bin/orus.mjs --help
+sha256sum -c SHA256SUMS
+
+Python 3 e PTY são usados somente no validador adicional; o aplicativo continua
+Node.js/biblioteca padrão sem dependências npm ou Python em execução normal.
+
+O catálogo JSON tem tools: 15 em build e no máximo 9 em read-only, antes de denies.
+Somente o schema preview_patch muda em relação à 0.2.8. Os outros 14 descritores
+completos permanecem idênticos. Os nomes patch e patch_bytes são exclusivos e
+ambos exigem string no envelope estrito. O alias não repara formato malformado.
+
+Os testes de contrato usam fetchImpl/SSE simulado; os testes médios executam os
+cinco testes reais do carrinho temporário para cada campo, com leitura, prévia,
+três commits aprovados individualmente e undo/redo. Isso não testa raciocínio,
+disponibilidade, latência nem compatibilidade real do provedor NVIDIA.
+
+A cobertura PTY real tem 14 cenários: sim, não, vazio, EOF, interrupção,
+conflito e PageUp/resize, cada um com patch e patch_bytes. Verifica cores
+preto/dourado, diff, aprovação manual, bytes do arquivo, histórico e restauração.
+
+Evidência atual: TESTES.txt, TESTES-TERMINAL.txt, VALIDACAO-0.2.9.md e BUILD-INFO.json.
+Os demais TESTES-*, REPRODUCAO-* e VALIDACAO-0.2.7/0.2.8 são históricos herdados.
+PREVIA-TUI.png também é histórica. O manifesto SHA256SUMS inclui todos arquivos
+internos, exceto ele próprio. O checksum do ZIP e o relatório da repetição dos
+testes após extração são externos ao ZIP.
+
+Nenhuma chamada à API real, uso/leitura de credenciais, modificação no Zino-HD,
+instalação ou início de systemd foi feito nesta etapa. O teste NVIDIA real fica
+com o coordenador. Node24, Windows e hardware/ISA do Zino não foram certificados.
+
+Não há aprovação em lote, transação multifarquivo, rollback global, journal
+durável ou lock multiprocesso. Use um único escritor e reavalie o estado após
+interrupção. Veja PATCHES-0.2.9.md para as garantias e limites exatos.

@@ -1,0 +1,6 @@
+Orus 0.2.3 | PTY Linux real | Node 22.22.1 | HTTP localhost mock | sem API real
+PASS CLI / plan / read_file ask + --auto / resposta=sim / requests=2 / audit=manual
+PASS CLI / build / write_file ask + --auto / resposta=nao / requests=2 / audit=denied
+PASS TUI / plan / read_file ask + --auto / resposta=sim / requests=2 / audit=manual
+PASS TUI / build / write_file ask + --auto / resposta=nao / requests=2 / audit=denied
+4/4 cenários passaram; arquivos temporários removidos; sem acesso ao Zino, rede remota ou systemd.

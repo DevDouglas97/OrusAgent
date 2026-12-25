@@ -1,0 +1,35 @@
+Orus 0.2.8 — reprodução local, sem API externa
+
+Use Linux e Node.js 22.22.1. Não é necessário npm install nem configurar chave.
+
+node --version
+node --test
+node --test test/patch-continuation.test.mjs test/patch-failure-status.test.mjs test/patch-partial-safety.test.mjs test/patch-continuation-tui.test.mjs test/patch-medium-integration.test.mjs
+node bin/orus.mjs --version
+node bin/orus.mjs --tools
+node bin/orus.mjs --read-only --tools
+node bin/orus.mjs --help
+
+O catálogo JSON é um objeto; conte a propriedade tools: 15 em build e 9 em
+read-only, antes de denies. Os 15 schemas de parâmetros são iguais aos de 0.2.7.
+
+O teste de média complexidade usa fetchImpl inteiramente simulado: ele não abre
+uma conexão externa. Verifica o identificador escolhido no payload, fragmentos
+SSE, leitura do código, preview e 3 commits individuais, execução real de cinco
+testes de um projeto temporário de carrinho e undo/redo individuais. Não prova
+qualidade de raciocínio, disponibilidade, limites ou latência do modelo NVIDIA.
+
+Os testes de TUI desta versão usam streams TTY simulados. Os registros antigos
+TESTES-TERMINAL*.txt e o validador Python herdado são históricos, não evidência
+de uma nova execução de terminal físico nesta versão. Não são dependências.
+
+Evidência desta versão: TESTES.txt e VALIDACAO-0.2.8.md no pacote. O relatório
+externo VALIDACAO-Orus-v0.2.8.md confirma o teste feito depois de extrair o ZIP
+final e contém o checksum desse ZIP. SHA256SUMS cobre todos os arquivos internos
+exceto o próprio manifesto. O checksum do ZIP fica em arquivo .sha256 externo.
+
+Não houve chamada real à API NVIDIA nem leitura/uso de credenciais. Essa etapa
+real, com nvidia/nemotron-3-ultra-550b-a55b, está reservada ao coordenador.
+Nenhum acesso ao Zino-HD, instalação de serviço ou uso de systemd foi realizado.
+A revisão continua individual: não há batch approval, rollback global, journal
+durável, lock multiprocesso ou promessa de atomicidade multifarquivo.
